@@ -1,0 +1,8 @@
+{
+  "queries_sha256": "96a8405778532420ef2f73021e4e7ca28e3d21d94fdd4b8ecc32b6dfa062209a",
+  "n_queries": 96,
+  "n_judgments": 634,
+  "pool_depth": 5,
+  "frozen": true,
+  "note": "Labels frozen before any metric was computed. Any later change must be logged in CHANGELOG of README."
+}

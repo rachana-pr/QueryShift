@@ -1,0 +1,848 @@
+{
+ "M01": {
+  "seed": [
+   "global-00",
+   "nonlocal-00"
+  ],
+  "to_judge": [
+   "assignment-01",
+   "customization-03",
+   "naming-00",
+   "naming-01",
+   "naming-02",
+   "naming-03",
+   "specialnames-07"
+  ]
+ },
+ "M02": {
+  "seed": [
+   "try-05",
+   "with-00"
+  ],
+  "to_judge": [
+   "exceptions-00",
+   "raise-01",
+   "try-00",
+   "try-02"
+  ]
+ },
+ "M03": {
+  "seed": [
+   "function-02",
+   "lambda-00"
+  ],
+  "to_judge": [
+   "booleans-00",
+   "function-01",
+   "function-03",
+   "function-04",
+   "types-24"
+  ]
+ },
+ "M04": {
+  "seed": [
+   "raise-01",
+   "try-03"
+  ],
+  "to_judge": [
+   "exceptions-00",
+   "raise-00",
+   "raise-02",
+   "try-01",
+   "try-02",
+   "try-04"
+  ]
+ },
+ "M05": {
+  "seed": [
+   "customization-06",
+   "types-10"
+  ],
+  "to_judge": [
+   "calls-04",
+   "customization-05",
+   "customization-07",
+   "customization-08",
+   "dict-00",
+   "dict-01",
+   "specialnames-16"
+  ]
+ },
+ "M06": {
+  "seed": [
+   "return-00",
+   "types-15"
+  ],
+  "to_judge": [
+   "calls-05",
+   "try-05",
+   "types-16",
+   "with-01",
+   "yield-00"
+  ]
+ },
+ "M07": {
+  "seed": [
+   "break-00",
+   "for-00",
+   "try-05"
+  ],
+  "to_judge": [
+   "continue-00",
+   "exceptions-00",
+   "try-02",
+   "try-04",
+   "while-00"
+  ]
+ },
+ "M08": {
+  "seed": [
+   "class-00",
+   "specialnames-03"
+  ],
+  "to_judge": [
+   "customization-00",
+   "specialnames-01",
+   "specialnames-02",
+   "specialnames-08",
+   "specialnames-09",
+   "types-18"
+  ]
+ },
+ "M09": {
+  "seed": [
+   "booleans-00",
+   "comparisons-00"
+  ],
+  "to_judge": [
+   "assignment-04",
+   "attribute-access-05",
+   "comparisons-01",
+   "comparisons-02",
+   "comparisons-03",
+   "comparisons-04",
+   "numeric-types-01",
+   "objects-03",
+   "operator-summary-00",
+   "power-00",
+   "types-01",
+   "types-07"
+  ]
+ },
+ "M10": {
+  "seed": [
+   "binary-01",
+   "power-00"
+  ],
+  "to_judge": [
+   "assignment-04",
+   "binary-02",
+   "calls-03",
+   "comparisons-04",
+   "operator-summary-00",
+   "operator-summary-02",
+   "specialnames-00",
+   "strings-04",
+   "subscriptions-01",
+   "types-02",
+   "types-04"
+  ]
+ },
+ "M11": {
+  "seed": [
+   "async-02",
+   "context-managers-00"
+  ],
+  "to_judge": [
+   "async-00",
+   "async-01",
+   "return-00",
+   "types-16",
+   "with-00",
+   "with-01"
+  ]
+ },
+ "M12": {
+  "seed": [
+   "assignment-05",
+   "numeric-types-01"
+  ],
+  "to_judge": [
+   "assignment-02",
+   "calls-05",
+   "comparisons-01",
+   "comparisons-06",
+   "customization-05",
+   "customization-07",
+   "numeric-types-00",
+   "numeric-types-02",
+   "specialnames-00",
+   "types-18",
+   "types-21",
+   "types-33"
+  ]
+ },
+ "M13": {
+  "seed": [
+   "customization-02",
+   "del-00"
+  ],
+  "to_judge": [
+   "attribute-access-01",
+   "attribute-access-04",
+   "calls-05",
+   "customization-01",
+   "customization-03"
+  ]
+ },
+ "M14": {
+  "seed": [
+   "for-00",
+   "types-15"
+  ],
+  "to_judge": [
+   "break-00",
+   "return-00",
+   "types-16",
+   "yield-00"
+  ]
+ },
+ "M15": {
+  "seed": [
+   "booleans-00",
+   "compound-05"
+  ],
+  "to_judge": [
+   "compound-02",
+   "compound-03",
+   "compound-04",
+   "types-01"
+  ]
+ },
+ "M16": {
+  "seed": [
+   "del-00",
+   "global-00"
+  ],
+  "to_judge": [
+   "customization-03",
+   "naming-00",
+   "naming-02",
+   "naming-03",
+   "specialnames-07"
+  ]
+ },
+ "N01": {
+  "seed": [
+   "nonlocal-00"
+  ],
+  "to_judge": [
+   "assignment-02",
+   "async-00",
+   "atom-identifiers-00",
+   "attribute-access-02",
+   "attribute-access-07",
+   "calls-00",
+   "compound-10",
+   "customization-03",
+   "function-00",
+   "function-01",
+   "function-02",
+   "function-04",
+   "function-05",
+   "global-00",
+   "import-01",
+   "import-03",
+   "lambda-00",
+   "naming-00",
+   "naming-01",
+   "naming-02",
+   "naming-03",
+   "specialnames-07",
+   "specialnames-14",
+   "try-01",
+   "types-11",
+   "types-12",
+   "types-14",
+   "types-17",
+   "types-19",
+   "types-24",
+   "types-29"
+  ]
+ },
+ "N02": {
+  "seed": [
+   "global-00"
+  ],
+  "to_judge": [
+   "assignment-01",
+   "assignment-06",
+   "attribute-access-02",
+   "compound-10",
+   "customization-03",
+   "del-00",
+   "dynamic-features-00",
+   "function-00",
+   "function-05",
+   "import-01",
+   "import-03",
+   "import-05",
+   "naming-00",
+   "naming-01",
+   "naming-02",
+   "naming-03",
+   "nonlocal-00",
+   "specialnames-07",
+   "types-11",
+   "types-12",
+   "types-19",
+   "types-23"
+  ]
+ },
+ "N03": {
+  "seed": [
+   "lambda-00"
+  ],
+  "to_judge": [
+   "assignment-00",
+   "async-00",
+   "booleans-00",
+   "callable-types-00",
+   "calls-02",
+   "calls-03",
+   "calls-05",
+   "comparisons-00",
+   "compound-05",
+   "compound-10",
+   "customization-01",
+   "customization-05",
+   "dict-00",
+   "execmodel-00",
+   "exprlists-00",
+   "function-00",
+   "function-01",
+   "function-04",
+   "function-05",
+   "objects-03",
+   "operator-summary-01",
+   "sequence-types-00",
+   "specialnames-16",
+   "strings-04",
+   "strings-05",
+   "subscriptions-00",
+   "types-00",
+   "types-07",
+   "types-10",
+   "types-11",
+   "types-14",
+   "types-17",
+   "types-19",
+   "types-29"
+  ]
+ },
+ "N04": {
+  "seed": [
+   "try-05"
+  ],
+  "to_judge": [
+   "compound-05",
+   "compound-06",
+   "continue-00",
+   "customization-01",
+   "exceptions-00",
+   "exceptions-01",
+   "function-04",
+   "objects-03",
+   "raise-00",
+   "raise-01",
+   "raise-02",
+   "try-00",
+   "try-01",
+   "try-02",
+   "try-03",
+   "try-04",
+   "types-15",
+   "types-29",
+   "with-00"
+  ]
+ },
+ "N05": {
+  "seed": [
+   "for-00"
+  ],
+  "to_judge": [
+   "async-01",
+   "break-00",
+   "compound-00",
+   "compound-01",
+   "compound-03",
+   "compound-04",
+   "compound-05",
+   "continue-00",
+   "else-00",
+   "exceptions-00",
+   "naming-00",
+   "operator-summary-00",
+   "operator-summary-01",
+   "try-02",
+   "try-04",
+   "try-05",
+   "types-15",
+   "while-00"
+  ]
+ },
+ "N06": {
+  "seed": [
+   "function-02"
+  ],
+  "to_judge": [
+   "assignment-00",
+   "assignment-04",
+   "calls-00",
+   "calls-01",
+   "calls-03",
+   "calls-04",
+   "calls-05",
+   "dict-00",
+   "exprlists-00",
+   "function-00",
+   "function-01",
+   "function-03",
+   "function-04",
+   "lambda-00",
+   "lists-00",
+   "pass-00",
+   "power-00",
+   "sequence-types-00",
+   "slicings-00",
+   "slicings-01",
+   "types-08",
+   "types-11"
+  ]
+ },
+ "N07": {
+  "seed": [
+   "attribute-access-00"
+  ],
+  "to_judge": [
+   "attribute-access-01",
+   "attribute-access-02",
+   "attribute-access-03",
+   "attribute-access-04",
+   "attribute-access-05",
+   "attribute-access-06",
+   "attribute-access-07",
+   "attribute-references-00",
+   "compound-16",
+   "sequence-types-00",
+   "specialnames-00",
+   "specialnames-09",
+   "specialnames-16",
+   "specialnames-17",
+   "try-01",
+   "types-01",
+   "types-11",
+   "types-13",
+   "types-21",
+   "types-31"
+  ]
+ },
+ "N08": {
+  "seed": [
+   "attribute-access-07"
+  ],
+  "to_judge": [
+   "assignment-02",
+   "attribute-access-00",
+   "attribute-access-01",
+   "attribute-access-02",
+   "attribute-access-03",
+   "attribute-access-04",
+   "attribute-access-05",
+   "attribute-access-08",
+   "class-01",
+   "customization-00",
+   "customization-06",
+   "customization-07",
+   "customization-08",
+   "import-01",
+   "objects-00",
+   "objects-02",
+   "sequence-types-03",
+   "specialnames-09",
+   "specialnames-10",
+   "specialnames-14",
+   "specialnames-16",
+   "types-04",
+   "types-13",
+   "types-18",
+   "types-20",
+   "types-21",
+   "types-29",
+   "types-32"
+  ]
+ },
+ "N09": {
+  "seed": [
+   "customization-01"
+  ],
+  "to_judge": [
+   "attribute-access-01",
+   "attribute-access-03",
+   "attribute-access-04",
+   "attribute-access-05",
+   "attribute-access-06",
+   "callable-types-00",
+   "calls-05",
+   "comparisons-00",
+   "context-managers-00",
+   "customization-02",
+   "customization-03",
+   "del-00",
+   "exceptions-00",
+   "execmodel-00",
+   "objects-00",
+   "objects-01",
+   "objects-02",
+   "objects-03",
+   "specialnames-00",
+   "specialnames-16",
+   "types-08",
+   "types-14",
+   "types-18",
+   "types-23",
+   "types-29"
+  ]
+ },
+ "N10": {
+  "seed": [
+   "comparisons-00"
+  ],
+  "to_judge": [
+   "assignment-04",
+   "atom-literals-00",
+   "booleans-00",
+   "calls-03",
+   "comparisons-01",
+   "comparisons-02",
+   "comparisons-03",
+   "comparisons-04",
+   "comparisons-05",
+   "comparisons-06",
+   "comparisons-07",
+   "compound-00",
+   "compound-01",
+   "compound-08",
+   "customization-05",
+   "dict-01",
+   "for-00",
+   "integers-00",
+   "objects-03",
+   "operator-summary-00",
+   "operator-summary-03",
+   "sequence-types-00",
+   "strings-04",
+   "types-00",
+   "types-01",
+   "types-02",
+   "types-03",
+   "types-04",
+   "types-07",
+   "types-20",
+   "types-26",
+   "types-27",
+   "with-01"
+  ]
+ },
+ "N11": {
+  "seed": [
+   "raise-01"
+  ],
+  "to_judge": [
+   "assert-00",
+   "assignment-02",
+   "context-managers-00",
+   "exceptions-00",
+   "exceptions-01",
+   "function-00",
+   "import-05",
+   "raise-00",
+   "raise-02",
+   "return-00",
+   "specialnames-01",
+   "try-01",
+   "try-02",
+   "try-03",
+   "try-04",
+   "types-28",
+   "types-29",
+   "types-30",
+   "types-31",
+   "with-00"
+  ]
+ },
+ "N12": {
+  "seed": [
+   "customization-06"
+  ],
+  "to_judge": [
+   "comparisons-01",
+   "comparisons-03",
+   "comparisons-04",
+   "comparisons-05",
+   "compound-14",
+   "customization-07",
+   "customization-08",
+   "dict-01",
+   "objects-02",
+   "sequence-types-00",
+   "sequence-types-02",
+   "sequence-types-03",
+   "specialnames-16",
+   "types-09",
+   "types-10"
+  ]
+ },
+ "N13": {
+  "seed": [
+   "binary-01"
+  ],
+  "to_judge": [
+   "binary-02",
+   "comparisons-07",
+   "conversions-00",
+   "floating-00",
+   "integers-00",
+   "numbers-00",
+   "numeric-types-01",
+   "objects-03",
+   "operator-summary-01",
+   "operator-summary-02",
+   "operator-summary-03",
+   "power-00",
+   "shifting-00",
+   "types-02",
+   "types-03",
+   "types-05",
+   "unary-00"
+  ]
+ },
+ "N14": {
+  "seed": [
+   "power-00"
+  ],
+  "to_judge": [
+   "assignment-04",
+   "assignment-05",
+   "binary-00",
+   "binary-01",
+   "calls-03",
+   "comparisons-04",
+   "conversions-00",
+   "floating-00",
+   "import-01",
+   "numbers-00",
+   "numeric-types-03",
+   "operator-summary-00",
+   "operator-summary-01",
+   "operator-summary-02",
+   "operator-summary-03",
+   "shifting-00",
+   "subscriptions-01",
+   "types-02",
+   "types-03",
+   "types-04",
+   "types-08",
+   "types-17",
+   "unary-00"
+  ]
+ },
+ "N15": {
+  "seed": [
+   "booleans-00"
+  ],
+  "to_judge": [
+   "binary-01",
+   "calls-03",
+   "comparisons-00",
+   "comparisons-01",
+   "comparisons-02",
+   "comparisons-06",
+   "comparisons-07",
+   "compound-08",
+   "customization-04",
+   "customization-05",
+   "customization-06",
+   "else-00",
+   "exprlists-00",
+   "function-02",
+   "numbers-00",
+   "numeric-types-03",
+   "operator-summary-00",
+   "operator-summary-02",
+   "power-00",
+   "return-00",
+   "strings-03",
+   "strings-04",
+   "types-01",
+   "types-03",
+   "while-00"
+  ]
+ },
+ "N16": {
+  "seed": [
+   "compound-05"
+  ],
+  "to_judge": [
+   "comparisons-00",
+   "compound-02",
+   "compound-03",
+   "compound-04",
+   "compound-06",
+   "compound-11",
+   "compound-12",
+   "compound-13",
+   "compound-14",
+   "compound-16",
+   "compound-17",
+   "customization-05",
+   "else-00",
+   "exceptions-01",
+   "identifiers-01",
+   "naming-00",
+   "operator-summary-01",
+   "specialnames-15",
+   "try-02",
+   "try-03",
+   "types-18"
+  ]
+ },
+ "N17": {
+  "seed": [
+   "types-15"
+  ],
+  "to_judge": [
+   "attribute-access-00",
+   "attribute-access-01",
+   "attribute-access-05",
+   "calls-05",
+   "comparisons-00",
+   "compound-05",
+   "customization-02",
+   "for-00",
+   "function-01",
+   "function-02",
+   "function-03",
+   "function-05",
+   "numeric-types-03",
+   "objects-02",
+   "return-00",
+   "sequence-types-00",
+   "sequence-types-03",
+   "specialnames-17",
+   "strings-05",
+   "subscriptions-01",
+   "try-05",
+   "types-05",
+   "types-06",
+   "types-08",
+   "types-11",
+   "types-16",
+   "types-18",
+   "types-19",
+   "types-24",
+   "types-26",
+   "types-28",
+   "types-29",
+   "types-32",
+   "while-00",
+   "yield-00"
+  ]
+ },
+ "N18": {
+  "seed": [
+   "context-managers-00",
+   "with-00"
+  ],
+  "to_judge": [
+   "async-02",
+   "attribute-access-04",
+   "attribute-access-05",
+   "calls-05",
+   "compound-05",
+   "customization-02",
+   "del-00",
+   "exceptions-00",
+   "execmodel-00",
+   "naming-01",
+   "naming-03",
+   "objects-02",
+   "specialnames-10",
+   "specialnames-11",
+   "strings-02",
+   "try-00",
+   "try-02",
+   "try-05",
+   "types-04",
+   "types-18",
+   "types-19",
+   "types-22",
+   "types-26",
+   "types-29",
+   "types-33",
+   "with-01"
+  ]
+ },
+ "N19": {
+  "seed": [
+   "strings-01"
+  ],
+  "to_judge": [
+   "assignment-06",
+   "attribute-access-05",
+   "comparisons-00",
+   "compound-16",
+   "import-04",
+   "import-05",
+   "operator-summary-03",
+   "strings-00",
+   "strings-02",
+   "strings-03",
+   "strings-04",
+   "strings-05",
+   "types-01",
+   "types-06",
+   "types-20",
+   "types-26",
+   "types-29"
+  ]
+ },
+ "N20": {
+  "seed": [
+   "try-03"
+  ],
+  "to_judge": [
+   "async-02",
+   "attribute-access-08",
+   "calls-04",
+   "compound-01",
+   "customization-01",
+   "customization-06",
+   "exceptions-00",
+   "exceptions-01",
+   "import-00",
+   "numeric-types-02",
+   "raise-00",
+   "raise-01",
+   "raise-02",
+   "specialnames-12",
+   "try-00",
+   "try-01",
+   "try-02",
+   "try-04",
+   "types-29",
+   "with-00",
+   "with-01"
+  ]
+ }
+}

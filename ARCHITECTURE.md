@@ -26,7 +26,15 @@ to the index?
   section heading; paragraphs are packed greedily up to `max_words`; an
   oversized paragraph is split on line boundaries. No overlap (overlap would
   make the same sentence relevant in two chunks).
-  `max_words` is tuned once so the corpus lands in 150–250 chunks, then frozen.
+  `max_words` is tuned once so the corpus lands in 150–250 chunks, then frozen
+  (`max_words = 230`, `min_words = 80` → 212 chunks).
+* **ASCII-table borders** (`+----+`, `|====|`) are stripped before chunking:
+  they carry no content but cost hundreds of subword tokens (the operator
+  precedence table alone was 2,202 tokens).
+* **Encoder length:** median chunk ≈ 325 subword tokens, so the dense
+  encoders run with `max_seq_length = 512` (MiniLM's default of 256 would
+  truncate 185 / 271 chunks). 22 / 271 chunks still exceed 512 tokens and
+  are truncated — reported as a limitation, and 256 vs 512 is an ablation.
 * **Chunk ID:** `<topic>-<nn>`; source reference = topic key + section title.
 
 ### 2.2 Distractor documents (hard negatives)
@@ -58,8 +66,9 @@ Paired design to isolate the effect of query shift:
 * **Labelling protocol:** (1) author the need from a chunk being read;
   (2) pooled review — union of top-5 from every strategy over all variants,
   each candidate judged and the judgement logged in
-  `data/queries/judgments.jsonl`; (3) labels frozen *before* any metrics are
-  computed. Labels are produced by the assistant reading chunk text; a human
+  `data/queries/judgments.jsonl` (with a `basis`: seed / read / screened /
+  assessor_added); (3) labels frozen *before* any metrics are computed
+  (`data/queries/labels_manifest.json` holds the sha256). Labels are produced by the assistant reading chunk text; a human
   second-pass review is recommended (see README limitations).
 
 ## 3. Software architecture
@@ -85,12 +94,13 @@ queryshift/
   evaluation/
     metrics.py        Recall@k, Precision@k, MRR@k, nDCG@k (pure functions)
     stats.py          bootstrap CIs, paired randomization test
+    queries.py        query/ground-truth loading and validation
     runner.py         run strategy × query set, record per-query metrics + latency
   experiments/
     run.py            main / distractor / ablation experiments → results/
   api/app.py          FastAPI service (search, compare, metrics)
 dashboard/app.py      Streamlit UI
-scripts/              corpus build, pooling for labelling
+scripts/              corpus build, pooling, label finalisation
 tests/                pytest unit tests
 data/                 corpus, distractors, queries (versioned inputs)
 results/              generated CSV/JSON/PNG (outputs)
@@ -110,7 +120,8 @@ pure and tested against hand-computed values.
    * Rerank candidate depth ∈ {10, 20, 50}
    * Reranking over dense-only candidates vs hybrid candidates
    * BM25 stop-word removal on/off
-   * Dense encoder: all-MiniLM-L6-v2 vs bge-small-en-v1.5
+   * Dense encoder: all-MiniLM-L6-v2 vs bge-small-en-v1.5 (with BGE's query instruction)
+   * Dense max sequence length: 256 vs 512 tokens
 4. **Statistics:** per-query metrics; 95 % bootstrap CIs (seeded); paired
    randomization tests on nDCG@10 between strategies.
 5. **Latency:** per-query wall clock (`perf_counter`), after warm-up, median

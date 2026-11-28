@@ -1,0 +1,50 @@
+{
+  "python_version": "3.11.9",
+  "main_source": "pydoc_data.topics (CPython 3.11)",
+  "main_source_sha256": "317c08184021a469fbdf7d8675bba798389fccb639e9020f65f2d84a8f2e57c0",
+  "distractor_sources": {
+    "library/ast.rst.txt": "2d97ba8d4e4bce14fdc86463cbb2e4653b7a71dbcf5c32a7ce294ff6aa19f046",
+    "library/dis.rst.txt": "5d02bb7e94ff79ef86749eefe8a35df0d10b28c2ac1530246afb929dcc324a5c"
+  },
+  "excluded_topics": {
+    "debugger": "pdb manual from the Library Reference, outside the Language Reference scope",
+    "string-methods": "stdtypes from the Library Reference, outside the Language Reference scope",
+    "typesseq": "stdtypes from the Library Reference, outside the Language Reference scope",
+    "typesseq-mutable": "stdtypes from the Library Reference, outside the Language Reference scope",
+    "typesmapping": "stdtypes from the Library Reference, outside the Language Reference scope",
+    "typesfunctions": "stdtypes from the Library Reference, outside the Language Reference scope",
+    "typesmethods": "stdtypes from the Library Reference, outside the Language Reference scope",
+    "typesmodules": "stdtypes from the Library Reference, outside the Language Reference scope",
+    "bltin-code-objects": "stdtypes from the Library Reference, outside the Language Reference scope",
+    "bltin-ellipsis-object": "stdtypes from the Library Reference, outside the Language Reference scope",
+    "bltin-null-object": "stdtypes from the Library Reference, outside the Language Reference scope",
+    "bltin-type-objects": "stdtypes from the Library Reference, outside the Language Reference scope",
+    "truth": "stdtypes from the Library Reference, outside the Language Reference scope",
+    "specialattrs": "stdtypes from the Library Reference, outside the Language Reference scope",
+    "formatstrings": "string module from the Library Reference, outside the Language Reference scope"
+  },
+  "aggregate_topics_processed_last": [
+    "execmodel",
+    "compound",
+    "specialnames"
+  ],
+  "chunking": {
+    "max_words": 230,
+    "min_words": 80,
+    "dedup_min_words": 8,
+    "overlap": 0
+  },
+  "n_main_chunks": 212,
+  "n_distractor_chunks": 59,
+  "dedup": {
+    "dropped_duplicate_paragraphs": 3,
+    "dropped_duplicate_sections": 34,
+    "topics_emptied_by_dedup": [
+      "augassign",
+      "if",
+      "in"
+    ]
+  },
+  "chunks_sha256": "2ab19109a122ee699437aca97c0ed270aa5836377c594010d493345066111b67",
+  "distractors_sha256": "22e5bd53ced9809edc89cec6c14f268118fc7aaac1e1d7a4db77889cbf4f59ab"
+}

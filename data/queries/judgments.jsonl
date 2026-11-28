@@ -1,0 +1,634 @@
+{"need_id": "M01", "chunk_id": "assignment-01", "relevant": true, "basis": "read", "reason": "binding in global vs nonlocal namespace on assignment"}
+{"need_id": "M01", "chunk_id": "customization-03", "relevant": false, "basis": "read", "reason": "__del__ at shutdown"}
+{"need_id": "M01", "chunk_id": "naming-00", "relevant": false, "basis": "read", "reason": "mentions nonlocal/global only in passing"}
+{"need_id": "M01", "chunk_id": "naming-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M01", "chunk_id": "naming-02", "relevant": true, "basis": "read", "reason": "global semantics"}
+{"need_id": "M01", "chunk_id": "naming-03", "relevant": true, "basis": "read", "reason": "nonlocal semantics"}
+{"need_id": "M01", "chunk_id": "specialnames-07", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M01", "chunk_id": "global-00", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "M01", "chunk_id": "nonlocal-00", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "M02", "chunk_id": "exceptions-00", "relevant": true, "basis": "read", "reason": "finally clause runs cleanup whether or not an exception occurred"}
+{"need_id": "M02", "chunk_id": "raise-01", "relevant": false, "basis": "read", "reason": "exception chaining"}
+{"need_id": "M02", "chunk_id": "try-00", "relevant": false, "basis": "read", "reason": "grammar only"}
+{"need_id": "M02", "chunk_id": "try-02", "relevant": false, "basis": "read", "reason": "except-clause example"}
+{"need_id": "M02", "chunk_id": "with-01", "relevant": true, "basis": "assessor_added", "reason": "with statement expressed as equivalent try/finally code calling __exit__"}
+{"need_id": "M02", "chunk_id": "try-05", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "M02", "chunk_id": "with-00", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "M03", "chunk_id": "booleans-00", "relevant": false, "basis": "read", "reason": "or as a default-value idiom, unrelated"}
+{"need_id": "M03", "chunk_id": "calls-01", "relevant": true, "basis": "assessor_added", "reason": "default values are calculated once when the function is defined"}
+{"need_id": "M03", "chunk_id": "function-01", "relevant": false, "basis": "read", "reason": "default syntax, not evaluation time"}
+{"need_id": "M03", "chunk_id": "function-03", "relevant": false, "basis": "read", "reason": "argument assignment"}
+{"need_id": "M03", "chunk_id": "function-04", "relevant": true, "basis": "read", "reason": "lambda is a shorthand for a def function definition"}
+{"need_id": "M03", "chunk_id": "types-24", "relevant": false, "basis": "read", "reason": "code object attributes"}
+{"need_id": "M03", "chunk_id": "function-02", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "M03", "chunk_id": "lambda-00", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "M04", "chunk_id": "exceptions-00", "relevant": false, "basis": "read", "reason": "general exception model"}
+{"need_id": "M04", "chunk_id": "raise-00", "relevant": false, "basis": "read", "reason": "raise grammar"}
+{"need_id": "M04", "chunk_id": "raise-02", "relevant": true, "basis": "read", "reason": "implicit chaining (__context__) and suppressing chaining with from None"}
+{"need_id": "M04", "chunk_id": "try-01", "relevant": false, "basis": "read", "reason": "plain except clause"}
+{"need_id": "M04", "chunk_id": "try-02", "relevant": false, "basis": "read", "reason": "plain except clause"}
+{"need_id": "M04", "chunk_id": "try-04", "relevant": true, "basis": "read", "reason": "except* semantics continued"}
+{"need_id": "M04", "chunk_id": "raise-01", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "M04", "chunk_id": "try-03", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "M05", "chunk_id": "calls-04", "relevant": false, "basis": "read", "reason": "**kwargs keys"}
+{"need_id": "M05", "chunk_id": "comparisons-05", "relevant": true, "basis": "assessor_added", "reason": "equal objects should have the same hash value or be unhashable"}
+{"need_id": "M05", "chunk_id": "customization-05", "relevant": false, "basis": "read", "reason": "only a pointer to the __hash__ paragraph"}
+{"need_id": "M05", "chunk_id": "customization-07", "relevant": true, "basis": "read", "reason": "__eq__/__hash__ rules for hashable collections"}
+{"need_id": "M05", "chunk_id": "customization-08", "relevant": true, "basis": "read", "reason": "overriding __eq__ without __hash__ makes instances unhashable"}
+{"need_id": "M05", "chunk_id": "dict-00", "relevant": false, "basis": "read", "reason": "dict display syntax"}
+{"need_id": "M05", "chunk_id": "dict-01", "relevant": true, "basis": "read", "reason": "dictionary key type should be hashable, excluding all mutable objects"}
+{"need_id": "M05", "chunk_id": "specialnames-16", "relevant": false, "basis": "read", "reason": "special method lookup on types"}
+{"need_id": "M05", "chunk_id": "customization-06", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "M05", "chunk_id": "types-10", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "M06", "chunk_id": "calls-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M06", "chunk_id": "try-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M06", "chunk_id": "types-16", "relevant": false, "basis": "read", "reason": "async generators"}
+{"need_id": "M06", "chunk_id": "with-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M06", "chunk_id": "yield-00", "relevant": false, "basis": "read", "reason": "yield statement, not return in a generator"}
+{"need_id": "M06", "chunk_id": "return-00", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "M06", "chunk_id": "types-15", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "M07", "chunk_id": "continue-00", "relevant": false, "basis": "read", "reason": "continue, not break"}
+{"need_id": "M07", "chunk_id": "exceptions-00", "relevant": false, "basis": "read", "reason": "general finally description, not break/else"}
+{"need_id": "M07", "chunk_id": "try-02", "relevant": false, "basis": "read", "reason": "except-clause example"}
+{"need_id": "M07", "chunk_id": "try-04", "relevant": false, "basis": "read", "reason": "try's else clause"}
+{"need_id": "M07", "chunk_id": "while-00", "relevant": true, "basis": "read", "reason": "break skips the else clause of a while loop"}
+{"need_id": "M07", "chunk_id": "break-00", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "M07", "chunk_id": "for-00", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "M07", "chunk_id": "try-05", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "M08", "chunk_id": "customization-00", "relevant": false, "basis": "read", "reason": "__new__ may be overridden in metaclasses; does not describe class creation"}
+{"need_id": "M08", "chunk_id": "specialnames-01", "relevant": false, "basis": "read", "reason": "__init_subclass__, not metaclass-based creation"}
+{"need_id": "M08", "chunk_id": "specialnames-02", "relevant": false, "basis": "read", "reason": "__set_name__ hook"}
+{"need_id": "M08", "chunk_id": "specialnames-08", "relevant": true, "basis": "read", "reason": "class object is created by calling metaclass(name, bases, namespace)"}
+{"need_id": "M08", "chunk_id": "specialnames-09", "relevant": false, "basis": "read", "reason": "__set_name__/__init_subclass__ steps after creation"}
+{"need_id": "M08", "chunk_id": "types-18", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M08", "chunk_id": "class-00", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "M08", "chunk_id": "specialnames-03", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "M09", "chunk_id": "assignment-04", "relevant": false, "basis": "read", "reason": "slice assignment order"}
+{"need_id": "M09", "chunk_id": "attribute-access-05", "relevant": false, "basis": "read", "reason": "attribute lookup chain"}
+{"need_id": "M09", "chunk_id": "comparisons-01", "relevant": false, "basis": "read", "reason": "value comparison semantics"}
+{"need_id": "M09", "chunk_id": "comparisons-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M09", "chunk_id": "comparisons-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M09", "chunk_id": "comparisons-04", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M09", "chunk_id": "numeric-types-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M09", "chunk_id": "objects-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M09", "chunk_id": "operator-summary-00", "relevant": false, "basis": "read", "reason": "precedence table"}
+{"need_id": "M09", "chunk_id": "power-00", "relevant": false, "basis": "read", "reason": "power operator evaluation order"}
+{"need_id": "M09", "chunk_id": "types-01", "relevant": false, "basis": "read", "reason": "NotImplemented"}
+{"need_id": "M09", "chunk_id": "types-07", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M09", "chunk_id": "booleans-00", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "M09", "chunk_id": "comparisons-00", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "M10", "chunk_id": "assignment-04", "relevant": false, "basis": "read", "reason": "assignment targets"}
+{"need_id": "M10", "chunk_id": "binary-02", "relevant": false, "basis": "read", "reason": "complex numbers and formatting"}
+{"need_id": "M10", "chunk_id": "calls-03", "relevant": false, "basis": "read", "reason": "*args/**kwargs"}
+{"need_id": "M10", "chunk_id": "comparisons-04", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M10", "chunk_id": "operator-summary-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M10", "chunk_id": "operator-summary-01", "relevant": true, "basis": "assessor_added", "reason": "precedence table: ** binds tighter than unary minus"}
+{"need_id": "M10", "chunk_id": "operator-summary-02", "relevant": false, "basis": "read", "reason": "float rounding footnotes"}
+{"need_id": "M10", "chunk_id": "specialnames-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M10", "chunk_id": "strings-04", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M10", "chunk_id": "subscriptions-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M10", "chunk_id": "types-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M10", "chunk_id": "types-04", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M10", "chunk_id": "binary-01", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "M10", "chunk_id": "power-00", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "M11", "chunk_id": "async-00", "relevant": false, "basis": "read", "reason": "coroutine definitions"}
+{"need_id": "M11", "chunk_id": "async-01", "relevant": false, "basis": "read", "reason": "async for"}
+{"need_id": "M11", "chunk_id": "return-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M11", "chunk_id": "types-16", "relevant": false, "basis": "read", "reason": "coroutine/async generator types"}
+{"need_id": "M11", "chunk_id": "with-00", "relevant": true, "basis": "read", "reason": "normal with statement calls __enter__ and __exit__"}
+{"need_id": "M11", "chunk_id": "with-01", "relevant": true, "basis": "read", "reason": "normal with statement equivalent code using __enter__/__exit__"}
+{"need_id": "M11", "chunk_id": "async-02", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "M11", "chunk_id": "context-managers-00", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "M12", "chunk_id": "assignment-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M12", "chunk_id": "calls-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M12", "chunk_id": "comparisons-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M12", "chunk_id": "comparisons-06", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M12", "chunk_id": "customization-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M12", "chunk_id": "customization-07", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M12", "chunk_id": "numeric-types-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M12", "chunk_id": "numeric-types-02", "relevant": true, "basis": "read", "reason": "__iadd__ etc. implement augmented assignment and should operate in place"}
+{"need_id": "M12", "chunk_id": "specialnames-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M12", "chunk_id": "types-18", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M12", "chunk_id": "types-21", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M12", "chunk_id": "types-33", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M12", "chunk_id": "assignment-05", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "M12", "chunk_id": "numeric-types-01", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "M13", "chunk_id": "attribute-access-01", "relevant": false, "basis": "read", "reason": "__delattr__ for attribute deletion"}
+{"need_id": "M13", "chunk_id": "attribute-access-04", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M13", "chunk_id": "calls-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M13", "chunk_id": "customization-01", "relevant": true, "basis": "read", "reason": "__del__ is called when the instance is about to be destroyed"}
+{"need_id": "M13", "chunk_id": "customization-03", "relevant": false, "basis": "read", "reason": "__del__ at interpreter shutdown, not del statement"}
+{"need_id": "M13", "chunk_id": "customization-02", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "M13", "chunk_id": "del-00", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "M14", "chunk_id": "break-00", "relevant": false, "basis": "read", "reason": "break statement"}
+{"need_id": "M14", "chunk_id": "return-00", "relevant": false, "basis": "read", "reason": "return in generator"}
+{"need_id": "M14", "chunk_id": "types-16", "relevant": false, "basis": "read", "reason": "asynchronous generators"}
+{"need_id": "M14", "chunk_id": "yield-00", "relevant": true, "basis": "read", "reason": "yield makes a function a generator function"}
+{"need_id": "M14", "chunk_id": "for-00", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "M14", "chunk_id": "types-15", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "M15", "chunk_id": "compound-02", "relevant": false, "basis": "read", "reason": "match grammar"}
+{"need_id": "M15", "chunk_id": "compound-03", "relevant": true, "basis": "read", "reason": "guard is evaluated after a successful pattern match"}
+{"need_id": "M15", "chunk_id": "compound-04", "relevant": true, "basis": "read", "reason": "worked example of a guard evaluating as false"}
+{"need_id": "M15", "chunk_id": "types-01", "relevant": false, "basis": "read", "reason": "None object"}
+{"need_id": "M15", "chunk_id": "booleans-00", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "M15", "chunk_id": "compound-05", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "M16", "chunk_id": "customization-03", "relevant": false, "basis": "read", "reason": "__del__ at shutdown"}
+{"need_id": "M16", "chunk_id": "naming-00", "relevant": false, "basis": "read", "reason": "general binding rules"}
+{"need_id": "M16", "chunk_id": "naming-02", "relevant": true, "basis": "read", "reason": "names in a global statement refer to top-level bindings"}
+{"need_id": "M16", "chunk_id": "naming-03", "relevant": false, "basis": "read", "reason": "nonlocal and class-block resolution; nothing on global or del"}
+{"need_id": "M16", "chunk_id": "specialnames-07", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "M16", "chunk_id": "del-00", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "M16", "chunk_id": "global-00", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "N01", "chunk_id": "assignment-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N01", "chunk_id": "async-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N01", "chunk_id": "atom-identifiers-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N01", "chunk_id": "attribute-access-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N01", "chunk_id": "attribute-access-07", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N01", "chunk_id": "calls-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N01", "chunk_id": "compound-10", "relevant": false, "basis": "read", "reason": "capture-pattern scoping rule, not about rebinding outer variables"}
+{"need_id": "N01", "chunk_id": "customization-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N01", "chunk_id": "function-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N01", "chunk_id": "function-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N01", "chunk_id": "function-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N01", "chunk_id": "function-04", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N01", "chunk_id": "function-05", "relevant": false, "basis": "read", "reason": "free variables can read outer locals; nothing about rebinding"}
+{"need_id": "N01", "chunk_id": "global-00", "relevant": false, "basis": "read", "reason": "global rebinds module-level names, not names of the enclosing function"}
+{"need_id": "N01", "chunk_id": "import-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N01", "chunk_id": "import-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N01", "chunk_id": "lambda-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N01", "chunk_id": "naming-00", "relevant": false, "basis": "read", "reason": "defines local/free variables; mentions nonlocal only in passing"}
+{"need_id": "N01", "chunk_id": "naming-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N01", "chunk_id": "naming-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N01", "chunk_id": "naming-03", "relevant": true, "basis": "read", "reason": "states that nonlocal makes names refer to bindings in the nearest enclosing function scope"}
+{"need_id": "N01", "chunk_id": "specialnames-07", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N01", "chunk_id": "specialnames-14", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N01", "chunk_id": "try-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N01", "chunk_id": "types-11", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N01", "chunk_id": "types-12", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N01", "chunk_id": "types-14", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N01", "chunk_id": "types-17", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N01", "chunk_id": "types-19", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N01", "chunk_id": "types-24", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N01", "chunk_id": "types-29", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N01", "chunk_id": "nonlocal-00", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "N02", "chunk_id": "assignment-01", "relevant": true, "basis": "read", "reason": "a name in a global statement is bound in the global namespace on assignment"}
+{"need_id": "N02", "chunk_id": "assignment-06", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N02", "chunk_id": "attribute-access-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N02", "chunk_id": "compound-10", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N02", "chunk_id": "customization-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N02", "chunk_id": "del-00", "relevant": false, "basis": "read", "reason": "about deleting names"}
+{"need_id": "N02", "chunk_id": "dynamic-features-00", "relevant": false, "basis": "read", "reason": "exec/eval namespaces"}
+{"need_id": "N02", "chunk_id": "function-00", "relevant": false, "basis": "read", "reason": "function object keeps a reference to globals; not about assignment"}
+{"need_id": "N02", "chunk_id": "function-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N02", "chunk_id": "import-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N02", "chunk_id": "import-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N02", "chunk_id": "import-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N02", "chunk_id": "naming-00", "relevant": false, "basis": "read", "reason": "general binding rules; does not explain assigning to module variables"}
+{"need_id": "N02", "chunk_id": "naming-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N02", "chunk_id": "naming-02", "relevant": true, "basis": "read", "reason": "global statement makes uses of the names refer to top-level (module) bindings"}
+{"need_id": "N02", "chunk_id": "naming-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N02", "chunk_id": "nonlocal-00", "relevant": false, "basis": "read", "reason": "nonlocal targets enclosing function scopes, not the module scope"}
+{"need_id": "N02", "chunk_id": "specialnames-07", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N02", "chunk_id": "types-11", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N02", "chunk_id": "types-12", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N02", "chunk_id": "types-19", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N02", "chunk_id": "types-23", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N02", "chunk_id": "global-00", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "N03", "chunk_id": "assignment-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N03", "chunk_id": "async-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N03", "chunk_id": "booleans-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N03", "chunk_id": "callable-types-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N03", "chunk_id": "calls-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N03", "chunk_id": "calls-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N03", "chunk_id": "calls-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N03", "chunk_id": "comparisons-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N03", "chunk_id": "compound-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N03", "chunk_id": "compound-10", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N03", "chunk_id": "customization-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N03", "chunk_id": "customization-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N03", "chunk_id": "dict-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N03", "chunk_id": "execmodel-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N03", "chunk_id": "exprlists-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N03", "chunk_id": "function-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N03", "chunk_id": "function-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N03", "chunk_id": "function-04", "relevant": true, "basis": "read", "reason": "anonymous functions are created with lambda expressions, a shorthand for def"}
+{"need_id": "N03", "chunk_id": "function-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N03", "chunk_id": "objects-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N03", "chunk_id": "operator-summary-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N03", "chunk_id": "sequence-types-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N03", "chunk_id": "specialnames-16", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N03", "chunk_id": "strings-04", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N03", "chunk_id": "strings-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N03", "chunk_id": "subscriptions-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N03", "chunk_id": "types-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N03", "chunk_id": "types-07", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N03", "chunk_id": "types-10", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N03", "chunk_id": "types-11", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N03", "chunk_id": "types-14", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N03", "chunk_id": "types-17", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N03", "chunk_id": "types-19", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N03", "chunk_id": "types-29", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N03", "chunk_id": "lambda-00", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "N04", "chunk_id": "compound-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N04", "chunk_id": "compound-06", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N04", "chunk_id": "continue-00", "relevant": false, "basis": "read", "reason": "continue inside try/finally; not what the finally clause is"}
+{"need_id": "N04", "chunk_id": "customization-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N04", "chunk_id": "exceptions-00", "relevant": true, "basis": "read", "reason": "finally clause specifies cleanup code executed whether or not an exception occurred"}
+{"need_id": "N04", "chunk_id": "exceptions-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N04", "chunk_id": "function-04", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N04", "chunk_id": "objects-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N04", "chunk_id": "raise-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N04", "chunk_id": "raise-01", "relevant": false, "basis": "read", "reason": "exception chaining"}
+{"need_id": "N04", "chunk_id": "raise-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N04", "chunk_id": "try-00", "relevant": false, "basis": "read", "reason": "grammar only"}
+{"need_id": "N04", "chunk_id": "try-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N04", "chunk_id": "try-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N04", "chunk_id": "try-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N04", "chunk_id": "try-04", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N04", "chunk_id": "types-15", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N04", "chunk_id": "types-29", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N04", "chunk_id": "with-00", "relevant": false, "basis": "read", "reason": "with statement, mentions finally only as a pattern"}
+{"need_id": "N04", "chunk_id": "try-05", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "N05", "chunk_id": "async-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N05", "chunk_id": "break-00", "relevant": true, "basis": "read", "reason": "break terminates the loop skipping the optional else clause"}
+{"need_id": "N05", "chunk_id": "compound-00", "relevant": false, "basis": "read", "reason": "suite syntax of if/else"}
+{"need_id": "N05", "chunk_id": "compound-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N05", "chunk_id": "compound-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N05", "chunk_id": "compound-04", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N05", "chunk_id": "compound-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N05", "chunk_id": "continue-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N05", "chunk_id": "else-00", "relevant": false, "basis": "read", "reason": "else of an if statement, not of a loop"}
+{"need_id": "N05", "chunk_id": "exceptions-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N05", "chunk_id": "naming-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N05", "chunk_id": "operator-summary-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N05", "chunk_id": "operator-summary-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N05", "chunk_id": "try-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N05", "chunk_id": "try-04", "relevant": false, "basis": "read", "reason": "else clause of a try statement"}
+{"need_id": "N05", "chunk_id": "try-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N05", "chunk_id": "types-15", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N05", "chunk_id": "while-00", "relevant": true, "basis": "read", "reason": "while loop's else suite runs when the condition is false; break skips it"}
+{"need_id": "N05", "chunk_id": "for-00", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "N06", "chunk_id": "assignment-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N06", "chunk_id": "assignment-04", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N06", "chunk_id": "calls-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N06", "chunk_id": "calls-01", "relevant": true, "basis": "read", "reason": "default values are calculated once at definition; a mutable default is shared by calls"}
+{"need_id": "N06", "chunk_id": "calls-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N06", "chunk_id": "calls-04", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N06", "chunk_id": "calls-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N06", "chunk_id": "dict-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N06", "chunk_id": "exprlists-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N06", "chunk_id": "function-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N06", "chunk_id": "function-01", "relevant": false, "basis": "read", "reason": "defines default parameter syntax but not when defaults are evaluated"}
+{"need_id": "N06", "chunk_id": "function-03", "relevant": false, "basis": "read", "reason": "argument-to-parameter assignment, nothing on evaluation time"}
+{"need_id": "N06", "chunk_id": "function-04", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N06", "chunk_id": "lambda-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N06", "chunk_id": "lists-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N06", "chunk_id": "pass-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N06", "chunk_id": "power-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N06", "chunk_id": "sequence-types-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N06", "chunk_id": "slicings-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N06", "chunk_id": "slicings-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N06", "chunk_id": "types-08", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N06", "chunk_id": "types-11", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N06", "chunk_id": "function-02", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "N07", "chunk_id": "attribute-access-01", "relevant": true, "basis": "read", "reason": "__getattr__ is only called if __getattribute__ raises AttributeError"}
+{"need_id": "N07", "chunk_id": "attribute-access-02", "relevant": false, "basis": "read", "reason": "module-level __getattr__, not instance attribute lookup"}
+{"need_id": "N07", "chunk_id": "attribute-access-03", "relevant": false, "basis": "read", "reason": "descriptor __get__"}
+{"need_id": "N07", "chunk_id": "attribute-access-04", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N07", "chunk_id": "attribute-access-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N07", "chunk_id": "attribute-access-06", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N07", "chunk_id": "attribute-access-07", "relevant": false, "basis": "read", "reason": "__slots__"}
+{"need_id": "N07", "chunk_id": "attribute-references-00", "relevant": true, "basis": "read", "reason": "__getattr__ is called as a fallback when __getattribute__ raises AttributeError"}
+{"need_id": "N07", "chunk_id": "compound-16", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N07", "chunk_id": "sequence-types-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N07", "chunk_id": "specialnames-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N07", "chunk_id": "specialnames-09", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N07", "chunk_id": "specialnames-16", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N07", "chunk_id": "specialnames-17", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N07", "chunk_id": "try-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N07", "chunk_id": "types-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N07", "chunk_id": "types-11", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N07", "chunk_id": "types-13", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N07", "chunk_id": "types-21", "relevant": true, "basis": "read", "reason": "if no attribute is found, the class's __getattr__ is called to satisfy the lookup"}
+{"need_id": "N07", "chunk_id": "types-31", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N07", "chunk_id": "attribute-access-00", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "N08", "chunk_id": "assignment-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N08", "chunk_id": "attribute-access-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N08", "chunk_id": "attribute-access-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N08", "chunk_id": "attribute-access-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N08", "chunk_id": "attribute-access-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N08", "chunk_id": "attribute-access-04", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N08", "chunk_id": "attribute-access-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N08", "chunk_id": "attribute-access-08", "relevant": false, "basis": "read", "reason": "implementation notes on __slots__ inheritance; does not explain fixing attributes or memory"}
+{"need_id": "N08", "chunk_id": "class-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N08", "chunk_id": "customization-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N08", "chunk_id": "customization-06", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N08", "chunk_id": "customization-07", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N08", "chunk_id": "customization-08", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N08", "chunk_id": "import-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N08", "chunk_id": "objects-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N08", "chunk_id": "objects-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N08", "chunk_id": "sequence-types-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N08", "chunk_id": "specialnames-09", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N08", "chunk_id": "specialnames-10", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N08", "chunk_id": "specialnames-14", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N08", "chunk_id": "specialnames-16", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N08", "chunk_id": "types-04", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N08", "chunk_id": "types-13", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N08", "chunk_id": "types-18", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N08", "chunk_id": "types-20", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N08", "chunk_id": "types-21", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N08", "chunk_id": "types-29", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N08", "chunk_id": "types-32", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N08", "chunk_id": "attribute-access-07", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "N09", "chunk_id": "attribute-access-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N09", "chunk_id": "attribute-access-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N09", "chunk_id": "attribute-access-04", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N09", "chunk_id": "attribute-access-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N09", "chunk_id": "attribute-access-06", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N09", "chunk_id": "callable-types-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N09", "chunk_id": "calls-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N09", "chunk_id": "comparisons-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N09", "chunk_id": "context-managers-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N09", "chunk_id": "customization-02", "relevant": true, "basis": "read", "reason": "__del__ is called when the reference count reaches zero (not directly by del)"}
+{"need_id": "N09", "chunk_id": "customization-03", "relevant": true, "basis": "read", "reason": "__del__ can be executed during interpreter shutdown (answers the exit-guarantee part)"}
+{"need_id": "N09", "chunk_id": "del-00", "relevant": false, "basis": "read", "reason": "del statement removes bindings; does not describe the finalizer"}
+{"need_id": "N09", "chunk_id": "exceptions-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N09", "chunk_id": "execmodel-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N09", "chunk_id": "objects-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N09", "chunk_id": "objects-01", "relevant": false, "basis": "read", "reason": "objects are garbage-collected; no method named"}
+{"need_id": "N09", "chunk_id": "objects-02", "relevant": false, "basis": "read", "reason": "do not rely on immediate finalization; no method named"}
+{"need_id": "N09", "chunk_id": "objects-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N09", "chunk_id": "specialnames-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N09", "chunk_id": "specialnames-16", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N09", "chunk_id": "types-08", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N09", "chunk_id": "types-14", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N09", "chunk_id": "types-18", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N09", "chunk_id": "types-23", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N09", "chunk_id": "types-29", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N09", "chunk_id": "customization-01", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "N10", "chunk_id": "assignment-04", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N10", "chunk_id": "atom-literals-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N10", "chunk_id": "booleans-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N10", "chunk_id": "calls-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N10", "chunk_id": "comparisons-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N10", "chunk_id": "comparisons-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N10", "chunk_id": "comparisons-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N10", "chunk_id": "comparisons-04", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N10", "chunk_id": "comparisons-05", "relevant": false, "basis": "read", "reason": "transitivity of comparisons, not chained-comparison semantics"}
+{"need_id": "N10", "chunk_id": "comparisons-06", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N10", "chunk_id": "comparisons-07", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N10", "chunk_id": "compound-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N10", "chunk_id": "compound-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N10", "chunk_id": "compound-08", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N10", "chunk_id": "customization-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N10", "chunk_id": "dict-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N10", "chunk_id": "for-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N10", "chunk_id": "integers-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N10", "chunk_id": "objects-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N10", "chunk_id": "operator-summary-00", "relevant": false, "basis": "read", "reason": "mentions chaining only as a cross-reference"}
+{"need_id": "N10", "chunk_id": "operator-summary-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N10", "chunk_id": "sequence-types-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N10", "chunk_id": "strings-04", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N10", "chunk_id": "types-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N10", "chunk_id": "types-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N10", "chunk_id": "types-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N10", "chunk_id": "types-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N10", "chunk_id": "types-04", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N10", "chunk_id": "types-07", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N10", "chunk_id": "types-20", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N10", "chunk_id": "types-26", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N10", "chunk_id": "types-27", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N10", "chunk_id": "with-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N10", "chunk_id": "comparisons-00", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "N11", "chunk_id": "assert-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N11", "chunk_id": "assignment-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N11", "chunk_id": "context-managers-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N11", "chunk_id": "exceptions-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N11", "chunk_id": "exceptions-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N11", "chunk_id": "function-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N11", "chunk_id": "import-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N11", "chunk_id": "raise-00", "relevant": false, "basis": "read", "reason": "raise grammar and re-raising, not chaining"}
+{"need_id": "N11", "chunk_id": "raise-02", "relevant": false, "basis": "read", "reason": "implicit context and suppression with from None, not setting a direct cause"}
+{"need_id": "N11", "chunk_id": "return-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N11", "chunk_id": "specialnames-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N11", "chunk_id": "try-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N11", "chunk_id": "try-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N11", "chunk_id": "try-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N11", "chunk_id": "try-04", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N11", "chunk_id": "types-28", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N11", "chunk_id": "types-29", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N11", "chunk_id": "types-30", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N11", "chunk_id": "types-31", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N11", "chunk_id": "with-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N11", "chunk_id": "raise-01", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "N12", "chunk_id": "comparisons-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N12", "chunk_id": "comparisons-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N12", "chunk_id": "comparisons-04", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N12", "chunk_id": "comparisons-05", "relevant": true, "basis": "read", "reason": "objects that are equal should have the same hash value or be unhashable"}
+{"need_id": "N12", "chunk_id": "compound-14", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N12", "chunk_id": "customization-07", "relevant": true, "basis": "read", "reason": "a class defining __eq__ without __hash__ is unhashable; equal objects must share hash"}
+{"need_id": "N12", "chunk_id": "customization-08", "relevant": true, "basis": "read", "reason": "overriding __eq__ sets __hash__ to None; rules for keeping or suppressing hash"}
+{"need_id": "N12", "chunk_id": "dict-01", "relevant": false, "basis": "read", "reason": "keys must be hashable; no eq/hash rule"}
+{"need_id": "N12", "chunk_id": "objects-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N12", "chunk_id": "sequence-types-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N12", "chunk_id": "sequence-types-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N12", "chunk_id": "sequence-types-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N12", "chunk_id": "specialnames-16", "relevant": false, "basis": "read", "reason": "special method lookup on types"}
+{"need_id": "N12", "chunk_id": "types-09", "relevant": false, "basis": "read", "reason": "frozenset is hashable"}
+{"need_id": "N12", "chunk_id": "types-10", "relevant": false, "basis": "read", "reason": "keys need constant hash; no eq/hash rule"}
+{"need_id": "N12", "chunk_id": "customization-06", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "N13", "chunk_id": "binary-02", "relevant": false, "basis": "read", "reason": "string formatting and complex numbers"}
+{"need_id": "N13", "chunk_id": "comparisons-07", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N13", "chunk_id": "conversions-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N13", "chunk_id": "floating-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N13", "chunk_id": "integers-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N13", "chunk_id": "numbers-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N13", "chunk_id": "numeric-types-01", "relevant": false, "basis": "read", "reason": "reflected operand methods"}
+{"need_id": "N13", "chunk_id": "objects-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N13", "chunk_id": "operator-summary-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N13", "chunk_id": "operator-summary-02", "relevant": true, "basis": "read", "reason": "footnote on the sign of the % result for floats vs math.fmod"}
+{"need_id": "N13", "chunk_id": "operator-summary-03", "relevant": false, "basis": "read", "reason": "precedence footnote on % formatting"}
+{"need_id": "N13", "chunk_id": "power-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N13", "chunk_id": "shifting-00", "relevant": false, "basis": "read", "reason": "shift as floor division"}
+{"need_id": "N13", "chunk_id": "types-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N13", "chunk_id": "types-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N13", "chunk_id": "types-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N13", "chunk_id": "unary-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N13", "chunk_id": "binary-01", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "N14", "chunk_id": "assignment-04", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N14", "chunk_id": "assignment-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N14", "chunk_id": "binary-00", "relevant": false, "basis": "read", "reason": "multiplicative/additive levels"}
+{"need_id": "N14", "chunk_id": "binary-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N14", "chunk_id": "calls-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N14", "chunk_id": "comparisons-04", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N14", "chunk_id": "conversions-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N14", "chunk_id": "floating-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N14", "chunk_id": "import-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N14", "chunk_id": "numbers-00", "relevant": false, "basis": "read", "reason": "-1 is unary minus applied to a literal; says nothing about ** precedence"}
+{"need_id": "N14", "chunk_id": "numeric-types-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N14", "chunk_id": "operator-summary-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N14", "chunk_id": "operator-summary-01", "relevant": true, "basis": "read", "reason": "precedence table lists ** above unary -x, so -1**2 is -(1**2)"}
+{"need_id": "N14", "chunk_id": "operator-summary-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N14", "chunk_id": "operator-summary-03", "relevant": false, "basis": "read", "reason": "footnote on ** with a unary operator on its right (2**-1)"}
+{"need_id": "N14", "chunk_id": "shifting-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N14", "chunk_id": "subscriptions-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N14", "chunk_id": "types-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N14", "chunk_id": "types-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N14", "chunk_id": "types-04", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N14", "chunk_id": "types-08", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N14", "chunk_id": "types-17", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N14", "chunk_id": "unary-00", "relevant": false, "basis": "read", "reason": "unary operators; precedence relative to ** only implicit in grammar"}
+{"need_id": "N14", "chunk_id": "power-00", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "N15", "chunk_id": "binary-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N15", "chunk_id": "calls-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N15", "chunk_id": "comparisons-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N15", "chunk_id": "comparisons-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N15", "chunk_id": "comparisons-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N15", "chunk_id": "comparisons-06", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N15", "chunk_id": "comparisons-07", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N15", "chunk_id": "compound-08", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N15", "chunk_id": "customization-04", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N15", "chunk_id": "customization-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N15", "chunk_id": "customization-06", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N15", "chunk_id": "else-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N15", "chunk_id": "exprlists-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N15", "chunk_id": "function-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N15", "chunk_id": "numbers-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N15", "chunk_id": "numeric-types-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N15", "chunk_id": "operator-summary-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N15", "chunk_id": "operator-summary-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N15", "chunk_id": "power-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N15", "chunk_id": "return-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N15", "chunk_id": "strings-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N15", "chunk_id": "strings-04", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N15", "chunk_id": "types-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N15", "chunk_id": "types-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N15", "chunk_id": "while-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N15", "chunk_id": "booleans-00", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "N16", "chunk_id": "comparisons-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N16", "chunk_id": "compound-02", "relevant": false, "basis": "read", "reason": "match grammar only"}
+{"need_id": "N16", "chunk_id": "compound-03", "relevant": true, "basis": "read", "reason": "match overview: the guard is evaluated only if the pattern succeeds"}
+{"need_id": "N16", "chunk_id": "compound-04", "relevant": true, "basis": "read", "reason": "worked example of a case whose pattern matches but whose guard fails"}
+{"need_id": "N16", "chunk_id": "compound-06", "relevant": false, "basis": "read", "reason": "irrefutable case blocks"}
+{"need_id": "N16", "chunk_id": "compound-11", "relevant": false, "basis": "read", "reason": "identifier note"}
+{"need_id": "N16", "chunk_id": "compound-12", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N16", "chunk_id": "compound-13", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N16", "chunk_id": "compound-14", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N16", "chunk_id": "compound-16", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N16", "chunk_id": "compound-17", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N16", "chunk_id": "customization-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N16", "chunk_id": "else-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N16", "chunk_id": "exceptions-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N16", "chunk_id": "identifiers-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N16", "chunk_id": "naming-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N16", "chunk_id": "operator-summary-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N16", "chunk_id": "specialnames-15", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N16", "chunk_id": "try-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N16", "chunk_id": "try-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N16", "chunk_id": "types-18", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N16", "chunk_id": "compound-05", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "N17", "chunk_id": "attribute-access-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N17", "chunk_id": "attribute-access-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N17", "chunk_id": "attribute-access-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N17", "chunk_id": "calls-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N17", "chunk_id": "comparisons-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N17", "chunk_id": "compound-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N17", "chunk_id": "customization-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N17", "chunk_id": "for-00", "relevant": false, "basis": "read", "reason": "for loop over iterables"}
+{"need_id": "N17", "chunk_id": "function-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N17", "chunk_id": "function-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N17", "chunk_id": "function-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N17", "chunk_id": "function-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N17", "chunk_id": "numeric-types-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N17", "chunk_id": "objects-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N17", "chunk_id": "return-00", "relevant": false, "basis": "read", "reason": "return inside a generator, not what calling it returns"}
+{"need_id": "N17", "chunk_id": "sequence-types-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N17", "chunk_id": "sequence-types-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N17", "chunk_id": "specialnames-17", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N17", "chunk_id": "strings-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N17", "chunk_id": "subscriptions-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N17", "chunk_id": "try-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N17", "chunk_id": "types-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N17", "chunk_id": "types-06", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N17", "chunk_id": "types-08", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N17", "chunk_id": "types-11", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N17", "chunk_id": "types-16", "relevant": false, "basis": "read", "reason": "asynchronous generator functions"}
+{"need_id": "N17", "chunk_id": "types-18", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N17", "chunk_id": "types-19", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N17", "chunk_id": "types-24", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N17", "chunk_id": "types-26", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N17", "chunk_id": "types-28", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N17", "chunk_id": "types-29", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N17", "chunk_id": "types-32", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N17", "chunk_id": "while-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N17", "chunk_id": "yield-00", "relevant": true, "basis": "read", "reason": "using yield in a function definition makes it a generator function"}
+{"need_id": "N17", "chunk_id": "types-15", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "N18", "chunk_id": "async-02", "relevant": false, "basis": "read", "reason": "asynchronous context managers (async with), not the plain with protocol"}
+{"need_id": "N18", "chunk_id": "attribute-access-04", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N18", "chunk_id": "attribute-access-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N18", "chunk_id": "calls-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N18", "chunk_id": "compound-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N18", "chunk_id": "customization-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N18", "chunk_id": "del-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N18", "chunk_id": "exceptions-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N18", "chunk_id": "execmodel-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N18", "chunk_id": "naming-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N18", "chunk_id": "naming-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N18", "chunk_id": "objects-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N18", "chunk_id": "specialnames-10", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N18", "chunk_id": "specialnames-11", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N18", "chunk_id": "strings-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N18", "chunk_id": "try-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N18", "chunk_id": "try-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N18", "chunk_id": "try-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N18", "chunk_id": "types-04", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N18", "chunk_id": "types-18", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N18", "chunk_id": "types-19", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N18", "chunk_id": "types-22", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N18", "chunk_id": "types-26", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N18", "chunk_id": "types-29", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N18", "chunk_id": "types-33", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N18", "chunk_id": "with-01", "relevant": true, "basis": "read", "reason": "with statement semantics continued: __exit__ return value and equivalent try/finally code"}
+{"need_id": "N18", "chunk_id": "context-managers-00", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "N18", "chunk_id": "with-00", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "N19", "chunk_id": "assignment-06", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N19", "chunk_id": "attribute-access-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N19", "chunk_id": "comparisons-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N19", "chunk_id": "compound-16", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N19", "chunk_id": "import-04", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N19", "chunk_id": "import-05", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N19", "chunk_id": "operator-summary-03", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N19", "chunk_id": "strings-00", "relevant": false, "basis": "read", "reason": "literal grammar; lists prefixes without explaining raw strings"}
+{"need_id": "N19", "chunk_id": "strings-02", "relevant": false, "basis": "read", "reason": "f-string prefix combinations"}
+{"need_id": "N19", "chunk_id": "strings-03", "relevant": false, "basis": "read", "reason": "escape sequence table"}
+{"need_id": "N19", "chunk_id": "strings-04", "relevant": false, "basis": "read", "reason": "escape sequence notes"}
+{"need_id": "N19", "chunk_id": "strings-05", "relevant": false, "basis": "read", "reason": "edge cases of raw literals, not how to create one"}
+{"need_id": "N19", "chunk_id": "types-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N19", "chunk_id": "types-06", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N19", "chunk_id": "types-20", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N19", "chunk_id": "types-26", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N19", "chunk_id": "types-29", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N19", "chunk_id": "strings-01", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
+{"need_id": "N20", "chunk_id": "async-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N20", "chunk_id": "attribute-access-08", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N20", "chunk_id": "calls-04", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N20", "chunk_id": "compound-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N20", "chunk_id": "customization-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N20", "chunk_id": "customization-06", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N20", "chunk_id": "exceptions-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N20", "chunk_id": "exceptions-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N20", "chunk_id": "import-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N20", "chunk_id": "numeric-types-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N20", "chunk_id": "raise-00", "relevant": false, "basis": "read", "reason": "raise statement"}
+{"need_id": "N20", "chunk_id": "raise-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N20", "chunk_id": "raise-02", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N20", "chunk_id": "specialnames-12", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N20", "chunk_id": "try-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N20", "chunk_id": "try-01", "relevant": false, "basis": "read", "reason": "plain except clause"}
+{"need_id": "N20", "chunk_id": "try-02", "relevant": false, "basis": "read", "reason": "plain except clause"}
+{"need_id": "N20", "chunk_id": "try-04", "relevant": true, "basis": "read", "reason": "except* semantics continued: wrapping of non-group exceptions, restrictions"}
+{"need_id": "N20", "chunk_id": "types-29", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N20", "chunk_id": "with-00", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N20", "chunk_id": "with-01", "relevant": false, "basis": "screened", "reason": "chunk text does not mention the concept the need asks about"}
+{"need_id": "N20", "chunk_id": "try-03", "relevant": true, "basis": "seed", "reason": "chunk the need was authored from"}
